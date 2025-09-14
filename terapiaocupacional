@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terapia Ocupacional - Informações e Recursos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background: #f5f6f7;
+      color: #333;
+    }
+    header {
+      background: #2c7a7b;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #285e61;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: #fff;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2c7a7b;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #2c7a7b;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+    }
+    .img-box {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .img-box img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    ul {
+      margin: 15px 0;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Terapia Ocupacional</h1>
+    <p>Promovendo autonomia, inclusão e qualidade de vida</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#areas">Áreas de Atuação</a>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#processo">Como funciona</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>O que é Terapia Ocupacional?</h2>
+    <p>
+      A Terapia Ocupacional é uma profissão da área da saúde que utiliza atividades e ocupações para promover
+      a autonomia, inclusão social, bem-estar e qualidade de vida. O terapeuta ocupacional atua com pessoas de todas as idades que apresentam dificuldades físicas, cognitivas, emocionais ou sociais.
+    </p>
+    <div class="img-box">
+      <img src="https://img.freepik.com/free-photo/rehabilitation-concept-patient-getting-therapy_23-2149356062.jpg" alt="Imagem sobre terapia ocupacional">
+    </div>
+  </section>
+
+  <section id="objetivos">
+    <h2>Objetivos da Terapia Ocupacional</h2>
+    <ul>
+      <li>Promover a independência nas atividades da vida diária.</li>
+      <li>Favorecer a participação social e comunitária.</li>
+      <li>Estimular o desenvolvimento de habilidades motoras e cognitivas.</li>
+      <li>Apoiar pessoas em processo de reabilitação física ou mental.</li>
+      <li>Oferecer recursos e adaptações para inclusão.</li>
+    </ul>
+  </section>
+
+  <section id="areas">
+    <h2>Áreas de Atuação</h2>
+    <p>O terapeuta ocupacional pode atuar em diferentes contextos, como:</p>
+    <ul>
+      <li><strong>Saúde Física:</strong> Reabilitação de pessoas após acidentes, cirurgias ou doenças neurológicas.</li>
+      <li><strong>Saúde Mental:</strong> Apoio a pessoas com transtornos psicológicos e emocionais.</li>
+      <li><strong>Pediatria:</strong> Estímulo ao desenvolvimento infantil em crianças com atrasos ou deficiências.</li>
+      <li><strong>Gerontologia:</strong> Cuidados com idosos, promovendo independência e prevenção de quedas.</li>
+      <li><strong>Inclusão Escolar:</strong> Apoio a crianças com necessidades especiais em ambiente escolar.</li>
+      <li><strong>Contextos Sociais:</strong> Projetos de inclusão, reintegração e acessibilidade.</li>
+    </ul>
+  </section>
+
+  <section id="beneficios">
+    <h2>Principais Benefícios</h2>
+    <ul>
+      <li>Maior autonomia e independência.</li>
+      <li>Reintegração social e comunitária.</li>
+      <li>Melhora da autoestima e bem-estar.</li>
+      <li>Adaptação de ambientes e recursos para maior acessibilidade.</li>
+      <li>Desenvolvimento de habilidades motoras, cognitivas e sociais.</li>
+    </ul>
+  </section>
+
+  <section id="processo">
+    <h2>Como Funciona o Processo Terapêutico</h2>
+    <p>O processo geralmente envolve:</p>
+    <ol>
+      <li><strong>Avaliação inicial:</strong> análise das necessidades do paciente.</li>
+      <li><strong>Definição de objetivos:</strong> metas realistas para evolução.</li>
+      <li><strong>Intervenção:</strong> uso de atividades, exercícios e adaptações.</li>
+      <li><strong>Acompanhamento:</strong> monitoramento constante dos progressos.</li>
+      <li><strong>Reavaliação:</strong> ajustes para melhorar os resultados.</li>
+    </ol>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Para mais informações sobre terapia ocupacional, entre em contato:</p>
+    <p>Email: <a href="mailto:contato@terapiaocupacional.com">contato@terapiaocupacional.com</a></p>
+    <p>Telefone: (00) 0000-0000</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Terapia Ocupacional | Desenvolvido para fins informativos</p>
+  </footer>
+</body>
+</html>
